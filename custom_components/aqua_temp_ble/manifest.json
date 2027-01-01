@@ -1,29 +1,29 @@
 {
   "domain": "aqua_temp_ble",
   "name": "Aqua Temp BLE",
-  "version": "0.18.3",
-  "config_flow": true,
-  "documentation": "https://github.com/ccxdomo/aqua-temp-ble",
-  "issue_tracker": "https://github.com/ccxdomo/aqua-temp-ble/issues",
-  "requirements": [
-    "bleak>=0.22.0",
-    "bleak-retry-connector>=3.5.0"
-  ],
-  "dependencies": [
-    "bluetooth"
+  "categories": [
+    "climate.heat_pumps_air_conditioning"
   ],
   "codeowners": [
     "@ccxdomo"
   ],
-  "iot_class": "local_polling",
-  "integration_type": "device",
+  "config_flow": true,
   "connectivity": [
     "bluetooth"
   ],
-  "categories": [
-    "climate.heat_pumps_air_conditioning"
+  "dependencies": [
+    "bluetooth"
   ],
+  "documentation": "https://github.com/ccxdomo/aqua-temp-ble",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/ccxdomo/aqua-temp-ble/issues",
   "loggers": [
     "custom_components.aqua_temp_ble"
-  ]
+  ],
+  "requirements": [
+    "bleak>=0.22.0",
+    "bleak-retry-connector>=3.5.0"
+  ],
+  "version": "0.18.4"
 }

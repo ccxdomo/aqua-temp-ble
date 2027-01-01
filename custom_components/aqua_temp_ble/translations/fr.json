@@ -51,7 +51,7 @@
         "title": "Nommez votre appareil",
         "description": "Le test de connexion vers {address} a réussi.\n\nL'unité transmet ses données en direct via Bluetooth : les capteurs de votre pompe à chaleur, son état d'alimentation et sa consigne de chauffe sont lus directement, et son alimentation et sa consigne peuvent être pilotées depuis Home Assistant.\n\nCe que le test a capturé :\n- Alimentation : {power}\n- Consigne de chauffe : {setpoint}\n- Température d'eau entrante : {inlet}\n- Température d'eau sortante : {outlet}\n- Température ambiante : {ambient}\n\nChoisissez un nom convivial pour cette pompe à chaleur :",
         "data": {
-          "name": "Nom"
+          "name": "[%key:component::aqua_temp_ble::config::step::confirm::data::name%]"
         }
       }
     },

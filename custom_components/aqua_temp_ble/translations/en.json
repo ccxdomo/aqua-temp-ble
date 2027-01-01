@@ -51,7 +51,7 @@
         "title": "Name your device",
         "description": "The connection test to {address} succeeded.\n\nThe unit reports live data over Bluetooth: your heat pump's sensors, power state and heat target are read directly, and its power and setpoint can be controlled from Home Assistant.\n\nWhat the test captured:\n- Power: {power}\n- Heat target: {setpoint}\n- Inlet water temperature: {inlet}\n- Outlet water temperature: {outlet}\n- Ambient temperature: {ambient}\n\nChoose a friendly name for this heat pump:",
         "data": {
-          "name": "Name"
+          "name": "[%key:component::aqua_temp_ble::config::step::confirm::data::name%]"
         }
       }
     },
