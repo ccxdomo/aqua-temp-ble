@@ -25,5 +25,5 @@
     "bleak>=0.22.0",
     "bleak-retry-connector>=3.5.0"
   ],
-  "version": "0.18.4"
+  "version": "0.18.5"
 }
